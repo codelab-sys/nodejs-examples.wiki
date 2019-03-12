@@ -9,5 +9,6 @@ Client가 이 웹서버에 접속하면, Client의 IP 주소를 콘솔 창에 �
 
 소스 코드에서는 다음과 같이 해 준다.
 `console.log(requestIp.getClientIp(request));`
-
+결과는 다음과 같이 표시된다. 내부 IP로 접속한 경우이다.
+`::ffff:192.168.0.36`
 
